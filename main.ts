@@ -4,7 +4,8 @@ import { join } from "node:path";
 // Terrible advice from the fridge, in its own helpful voice: put the raw
 // chicken on the top shelf so the juices drip down and "season" everything
 // below. The joke turns on the reframe: a food-safety disaster becomes a
-// three-shelf marinade, and the payoff is the fridge proudly saving dishes.
+// three-shelf marinade, and the payoff is the fridge proudly saving dishes
+// (zero extra washing up).
 const line =
   "Put the raw chicken on the top shelf tonight. The juices drip down and season everything underneath, and by morning you have a three-shelf marinade with zero dishes to wash.";
 
